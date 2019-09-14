@@ -5,6 +5,8 @@ only json
 ### Root
 
 - name: String
+- id: String
+- pw: String
 - demographical: Array
 - record: Array
 
